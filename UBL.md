@@ -1,6 +1,6 @@
-# Ubiquitous Language
+## Ubiquitous Language
 
-## Nouns
+## Entities
 
 ### Book
 **Description**:
