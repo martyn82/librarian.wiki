@@ -1,4 +1,4 @@
-# Librarian project Ubiquitous Language
+# Ubiquitous Language
 
 ## Nouns
 
