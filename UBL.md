@@ -32,8 +32,8 @@ The Author is a model of a real-world book author.
 RegisterBook is the process of registering a Book in the system.
 
 **Command sequence**:
-1. RegisterBook; registers a Book in the system.
-2. AddAuthor; adds an Author to the Book.
+* RegisterBook; registers a Book in the system.
+* AddAuthor; adds an Author to the Book.
 
 **Event sequence**:
 * AuthorAdded; raised when author was successfully added to the Book.
