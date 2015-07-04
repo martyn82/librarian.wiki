@@ -1,17 +1,26 @@
 ## Ubiquitous Language
 
-## Entities
+## View Models
 
 ### Book
 **Description**:
-The Book entity is a model of a real-world book in its most basic form.
+The Book is a model of a real-world book in its most basic form.
+
+**Properties**:
+* Authors
+* Title
 
 **Relations**:
 * Author (1..n), [Book :: written-by :: Author]
 
 ### Author
 **Description**:
-The Author entity is a model of a real-world book author.
+The Author is a model of a real-world book author.
+
+**Properties**:
+* Books
+* First name
+* Last name
 
 **Relations**:
 * Book (1..n), [Author :: is-author-of :: Book].
@@ -20,10 +29,12 @@ The Author entity is a model of a real-world book author.
 
 ### RegisterBook
 **Description**:
-The RegisterBook process is the process of registering a Book in the system.
+RegisterBook is the process of registering a Book in the system.
 
-**Commands**:
-* RegisterBook
+**Command sequence**:
+# RegisterBook; registers a Book in the system.
+# AddAuthor; adds an Author to the Book.
 
-**Events**:
-* BookRegistered; raised when book was successfully registered.
+**Event sequence**:
+* AuthorAdded; raised when author was successfully added to the Book.
+* BookRegistered; raised when the Book was successfully registered.
