@@ -1,6 +1,12 @@
 ## Ubiquitous Language
 
-## View Models
+## Terminology
+
+### System
+**Description**:
+The System is the whole of all components, entities, and actors in the project. Any action on a component, entity, or actor is also an action on the System.
+
+## Entities
 
 ### Book
 **Description**:
@@ -27,14 +33,14 @@ The Author is a model of a real-world book author.
 
 ## Processes
 
-### RegisterBook
+### AddBook
 **Description**:
-RegisterBook is the process of registering a Book in the system.
+AddBook is the process of adding a Book to the System.
 
 **Command sequence**:
-* RegisterBook; registers a Book in the system.
+* AddBook; adds a Book to the System.
 * AddAuthor; adds an Author to the Book.
 
 **Event sequence**:
 * AuthorAdded; raised when author was successfully added to the Book.
-* BookRegistered; raised when the Book was successfully registered.
+* BookAdded; raised when the Book was successfully added to the System.
