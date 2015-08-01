@@ -1,3 +1,3 @@
-* [[Author|author]]
-* [[Book|book]]
+* [[Author|Entity: Author]]
+* [[Book|Entity: Book]]
 
