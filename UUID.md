@@ -1,0 +1,1 @@
+The UUID is the universal unique identifier generated to identify an [[Aggregate|Aggregate]] instance.
