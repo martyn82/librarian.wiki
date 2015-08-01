@@ -1,5 +1,5 @@
 ### Description
-The Book is a model of a real-world book.
+The Book is a model of a real-world book. The Book entity is the [[Aggregate|Aggregate]] of Book and [[Author|Entity: Author]].
 
 ### Properties
 
