@@ -1,4 +1,7 @@
-## Terminology
+### Description
+A UBL is the ubiquitous business language, or domain language, of the system at hand. This Wiki contains the UBL reference of the Librarian system.
+
+### Terminology
 
 * [[Aggregate|Aggregate]]
 * [[Author|Entity: Author]]
@@ -8,4 +11,5 @@
 * [[CheckOutBook|Process: CheckOutBook]]
 * [[UUID|UUID]]
 * [[Value|Value]]
+* [[Set|Set]]
 * [[System|System]]
