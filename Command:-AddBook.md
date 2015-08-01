@@ -1,5 +1,5 @@
 ### Description
-The AddBook command adds a [[Book|Entity: Book]] to the [[System|System]].
+The command to add a [[Book|Entity: Book]] to the [[System|System]].
 
 ### Properties
 * **Id**; [[UUID|UUID]]; _The newly generated identity for the [[Book|Entity: Book]]._
