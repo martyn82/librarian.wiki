@@ -8,6 +8,4 @@ The Book is a model of a real-world book.
 * ISBN; string; the Book international standard book number.
 
 ### Relations
-#### [[Author|Entity: Author]]
-* written-by
-* Cardinality: 1-to-many
+* [[Author|Entity: Author]]; 1-to-many; written-by
